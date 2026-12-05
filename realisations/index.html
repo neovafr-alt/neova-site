@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Réalisations | Neova</title>
+  <meta name="description" content="Ce que Neova construit : des sites qui prennent les réservations et les paiements, un standard téléphonique IA, des automatisations sur mesure. Exemples réels et démonstrations."/>
+  <link rel="canonical" href="https://neova.agency/realisations/"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://neova.agency/realisations/"/>
+  <meta property="og:title" content="Réalisations | Neova"/>
+  <meta property="og:description" content="Un outil différent pour chaque problème : site de réservation et de vente, standard téléphonique IA, automatisations."/>
+  <meta property="og:image" content="https://neova.agency/sites-sur-mesure/leila-ordi-boutique.jpg"/>
+  <meta property="og:locale" content="fr_FR"/>
+  <meta property="og:site_name" content="Neova"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23000'/%3E%3Cpath d='M9 23V9h2.5l8 9.5V9H22v14h-2.5l-8-9.5V23H9z' fill='%230EA5E9'/%3E%3C/svg%3E"/>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{--sky:#0EA5E9;--sky-dark:#0284C7;--sky-light:#7dd3fc;--near-black:#1d1d1f;--apple-gray:#f5f5f7;--muted:#6e6e73}
+    html{scroll-behavior:smooth}
+    body{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','Helvetica Neue',Arial,sans-serif;color:#fff;background:#000;line-height:1.6;-webkit-font-smoothing:antialiased}
+    img{max-width:100%;height:auto;display:block}
+    a{color:var(--sky);text-decoration:none}
+
+    nav{position:fixed;top:0;left:0;right:0;z-index:300;display:flex;align-items:center;justify-content:space-between;padding:0 22px;height:48px;background:rgba(22,22,23,.9);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px)}
+    .brand-name{font-size:18px;font-weight:700;letter-spacing:4px;color:#fff;text-transform:uppercase}
+    .brand-name em{font-style:normal;color:var(--sky)}
+    .nav-liens{display:flex;gap:18px;align-items:center;font-size:13px}
+    .nav-liens a{color:rgba(255,255,255,.72)}
+    .nav-liens a:hover{color:var(--sky)}
+    .nav-cta{padding:6px 14px;border-radius:50px;background:var(--sky);color:#fff!important;font-weight:600}
+
+    .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+    section{padding:90px 0}
+    .sombre{background:#000}
+    .clair{background:var(--apple-gray);color:var(--near-black)}
+    .eyebrow{display:inline-block;font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--sky);margin-bottom:18px}
+    h1{font-size:clamp(38px,6vw,64px);font-weight:700;letter-spacing:-.035em;line-height:1.05;margin-bottom:22px}
+    h1 em,h2 em{font-style:normal;color:var(--sky)}
+    h2{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.03em;line-height:1.1;margin-bottom:14px}
+    .chapo{font-size:clamp(17px,2vw,20px);color:rgba(255,255,255,.72);max-width:40em;line-height:1.55}
+    .tete{padding:150px 0 70px}
+
+    .projets{display:grid;gap:28px}
+    .projet{display:grid;grid-template-columns:1.15fr 1fr;background:#fff;border-radius:24px;overflow:hidden;color:var(--near-black)}
+    .projet-visuel{background:#e8e8ed;display:grid;place-items:center;min-height:300px}
+    .projet-visuel img{width:100%;height:100%;object-fit:cover;object-position:top}
+    .projet-texte{padding:34px 32px;display:flex;flex-direction:column;gap:12px}
+    .etiquettes{display:flex;gap:8px;flex-wrap:wrap}
+    .etiquette{font-size:12px;font-weight:600;padding:4px 10px;border-radius:50px;background:var(--apple-gray);color:var(--muted)}
+    .etiquette.livre{background:#e3f6ec;color:#1d7a4a}
+    .etiquette.demo{background:#e6f4fd;color:var(--sky-dark)}
+    .projet h3{font-size:26px;letter-spacing:-.025em;line-height:1.15}
+    .projet p{font-size:15.5px;color:var(--muted)}
+    .projet ul{list-style:none;display:grid;gap:6px;font-size:15px;color:#3a3a3c}
+    .projet li{position:relative;padding-left:20px}
+    .projet li::before{content:"";position:absolute;left:0;top:.65em;width:10px;height:2px;background:var(--sky)}
+    .liens{display:flex;gap:18px;flex-wrap:wrap;margin-top:auto;padding-top:8px;font-weight:600;font-size:15px}
+    .liens a{color:var(--sky-dark)}
+    .liens a:hover{text-decoration:underline}
+    .onde{width:70%;max-width:340px;color:var(--sky)}
+
+    .contact{text-align:center}
+    .contact .chapo{margin:0 auto}
+    .bouton{display:inline-flex;margin-top:30px;padding:14px 28px;border-radius:50px;font-size:16px;font-weight:600;background:var(--sky);color:#fff}
+    .bouton:hover{background:var(--sky-dark)}
+    .coordonnees{margin-top:22px;font-size:16px;color:rgba(255,255,255,.7)}
+    .coordonnees a{color:#fff;font-weight:600}
+
+    footer{border-top:1px solid rgba(255,255,255,.08);padding:30px 22px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;max-width:1100px;margin:0 auto}
+    .footer-links{display:flex;gap:18px;flex-wrap:wrap;font-size:12px}
+    .footer-links a{color:rgba(255,255,255,.5)}
+    .footer-links a:hover{color:var(--sky)}
+    .footer-copy{font-size:12px;color:rgba(255,255,255,.3)}
+
+    @media(max-width:820px){
+      .projet{grid-template-columns:1fr}
+      .projet-visuel{min-height:220px}
+      .projet-texte{padding:26px 22px}
+    }
+    @media(max-width:560px){section{padding:70px 0}.tete{padding:115px 0 50px}}
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="/" aria-label="Neova, accueil"><span class="brand-name">NEO<em>VA</em></span></a>
+  <div class="nav-liens">
+    <a href="/">Accueil</a>
+    <a class="nav-cta" href="https://calendar.app.google/R4ugqFzZaBMKv9Q47" target="_blank" rel="noopener">Réserver 15 min</a>
+  </div>
+</nav>
+
+<main>
+  <section class="sombre tete">
+    <div class="wrap">
+      <span class="eyebrow">Réalisations</span>
+      <h1>Un problème,<br><em>le bon outil.</em></h1>
+      <p class="chapo">Chaque entreprise perd du temps ou des clients à un endroit différent. Parfois la réponse est un site, parfois un standard téléphonique, parfois une automatisation. Voici ce que je construis, avec ce qui est livré et ce qui est en démonstration.</p>
+    </div>
+  </section>
+
+  <section class="clair">
+    <div class="wrap projets">
+
+      <article class="projet">
+        <div class="projet-visuel"><img src="/sites-sur-mesure/leila-ordi-boutique.jpg" width="1200" height="717" alt="La boutique du site Les Mailles de Leïla" loading="lazy"/></div>
+        <div class="projet-texte">
+          <div class="etiquettes"><span class="etiquette livre">Livré</span><span class="etiquette">Site sur mesure</span></div>
+          <h3>Les Mailles de Leïla</h3>
+          <p>Ateliers de crochet et créations faites main, à Saint-Denis de La Réunion. Le site prend les réservations et les commandes, et encaisse en ligne.</p>
+          <ul>
+            <li>Réservation des ateliers adultes et enfants</li>
+            <li>Boutique, paiement en ligne, livraison calculée toute seule</li>
+            <li>Un espace où Leïla modifie tout elle-même</li>
+          </ul>
+          <div class="liens"><a href="/sites-sur-mesure/#exemple">Voir le projet en détail →</a><a href="https://lesmaillesdeleila.re" target="_blank" rel="noopener">Visiter le site</a></div>
+        </div>
+      </article>
+
+      <article class="projet">
+        <div class="projet-visuel" aria-hidden="true">
+          <svg class="onde" viewBox="0 0 300 120" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"><path d="M10 60h20M45 40v40M60 25v70M75 45v30M90 15v90M105 35v50M120 50v20M135 20v80M150 40v40M165 10v100M180 35v50M195 50v20M210 25v70M225 45v30M240 30v60M255 50v20M270 60h20"/></svg>
+        </div>
+        <div class="projet-texte">
+          <div class="etiquettes"><span class="etiquette demo">Démonstration</span><span class="etiquette">Standard téléphonique IA</span></div>
+          <h3>Le standard qui ne rate aucun appel</h3>
+          <p>Quand personne ne peut décrocher, un agent vocal répond, comprend la demande et prend le rendez-vous. Vous recevez un mail, un SMS et le rendez-vous dans votre agenda.</p>
+          <ul>
+            <li>Décroche le soir, le week-end, pendant les rendez-vous</li>
+            <li>Pose le rendez-vous directement dans votre agenda</li>
+            <li>Vous transmet chaque demande, rien ne se perd</li>
+          </ul>
+          <div class="liens"><a href="/demo-standard/">Écouter un vrai appel →</a><a href="/standard-ia/">En savoir plus</a></div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="sombre contact">
+    <div class="wrap">
+      <span class="eyebrow">Votre projet</span>
+      <h2>Le vôtre ne ressemble à aucun de ceux-là ?</h2>
+      <p class="chapo">C'est normal : tout est fait sur mesure. Racontez-moi ce qui vous prend du temps, je vous dis ce qu'on peut construire.</p>
+      <a class="bouton" href="https://calendar.app.google/R4ugqFzZaBMKv9Q47" target="_blank" rel="noopener">Réserver 15 minutes</a>
+      <p class="coordonnees"><a href="tel:+33783802565">07 83 80 25 65</a> · <a href="mailto:contact@neova.agency">contact@neova.agency</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span class="footer-copy">© 2026 Neova · Moins de tâches. Plus de clients.</span>
+  <div class="footer-links">
+    <a href="/">Accueil</a>
+    <a href="/sites-sur-mesure/">Sites sur mesure</a>
+    <a href="/mentions-legales.html">Mentions légales</a>
+    <a href="/confidentialite.html">Confidentialité</a>
+  </div>
+</footer>
+
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "809ada0c61c2436a82fe9d762f22730a"}'></script>
+</body>
+</html>

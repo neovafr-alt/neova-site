@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Site internet sur mesure avec réservation et paiement en ligne | Neova</title>
+  <meta name="description" content="Un site qui prend vos réservations et vos commandes, encaisse en ligne et que vous modifiez vous-même. Exemple réel : Les Mailles de Leïla, à Saint-Denis de La Réunion."/>
+  <link rel="canonical" href="https://neova.agency/sites-sur-mesure/"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://neova.agency/sites-sur-mesure/"/>
+  <meta property="og:title" content="Un site qui travaille pendant que vous travaillez | Neova"/>
+  <meta property="og:description" content="Réservations, boutique, paiement en ligne, et un espace pour tout modifier vous-même. Exemple réel : Les Mailles de Leïla."/>
+  <meta property="og:image" content="https://neova.agency/sites-sur-mesure/leila-ordi-boutique.jpg"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="717"/>
+  <meta property="og:locale" content="fr_FR"/>
+  <meta property="og:site_name" content="Neova"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23000'/%3E%3Cpath d='M9 23V9h2.5l8 9.5V9H22v14h-2.5l-8-9.5V23H9z' fill='%230EA5E9'/%3E%3C/svg%3E"/>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{--sky:#0EA5E9;--sky-dark:#0284C7;--sky-light:#7dd3fc;--near-black:#1d1d1f;--apple-gray:#f5f5f7;--muted:#6e6e73}
+    html{scroll-behavior:smooth;scroll-padding-top:60px}
+    body{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','Helvetica Neue',Arial,sans-serif;color:#fff;background:#000;line-height:1.6;-webkit-font-smoothing:antialiased}
+    img{max-width:100%;height:auto;display:block}
+    a{color:var(--sky);text-decoration:none}
+
+    nav{position:fixed;top:0;left:0;right:0;z-index:300;display:flex;align-items:center;justify-content:space-between;padding:0 22px;height:48px;background:rgba(22,22,23,.9);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px)}
+    .brand-name{font-size:18px;font-weight:700;letter-spacing:4px;color:#fff;text-transform:uppercase}
+    .brand-name em{font-style:normal;color:var(--sky)}
+    .nav-liens{display:flex;gap:18px;align-items:center;font-size:13px}
+    .nav-liens a{color:rgba(255,255,255,.72)}
+    .nav-liens a:hover{color:var(--sky)}
+    .nav-cta{padding:6px 14px;border-radius:50px;background:var(--sky);color:#fff!important;font-weight:600}
+
+    .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+    .sombre{background:#000;color:#fff}
+    .clair{background:var(--apple-gray);color:var(--near-black)}
+    section{padding:96px 0}
+    .eyebrow{display:inline-block;font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--sky);margin-bottom:18px}
+    .clair .eyebrow{color:var(--sky-dark)}
+    h1{font-size:clamp(38px,6vw,68px);font-weight:700;letter-spacing:-.035em;line-height:1.05;margin-bottom:22px}
+    h1 em,h2 em{font-style:normal;color:var(--sky)}
+    h2{font-size:clamp(30px,4.4vw,46px);font-weight:700;letter-spacing:-.03em;line-height:1.1;margin-bottom:16px}
+    .chapo{font-size:clamp(17px,2vw,20px);color:rgba(255,255,255,.72);max-width:40em;line-height:1.55}
+    .clair .chapo{color:var(--muted)}
+
+    .hero{padding:150px 0 90px;text-align:center;position:relative;overflow:hidden}
+    .hero::before{content:"";position:absolute;inset:-20% 10% auto;height:520px;background:radial-gradient(closest-side,rgba(14,165,233,.22),transparent);pointer-events:none}
+    .hero .wrap{position:relative}
+    .hero .chapo{margin:0 auto}
+    .boutons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+    .bouton{display:inline-flex;align-items:center;justify-content:center;padding:14px 28px;border-radius:50px;font-size:16px;font-weight:600;background:var(--sky);color:#fff;border:1px solid var(--sky);transition:background .2s}
+    .bouton:hover{background:var(--sky-dark);border-color:var(--sky-dark)}
+    .bouton-ligne{background:transparent;color:#fff;border-color:rgba(255,255,255,.3)}
+    .bouton-ligne:hover{background:rgba(255,255,255,.08);border-color:#fff}
+
+    .cartes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:44px}
+    .carte{background:#fff;border-radius:20px;padding:28px 24px}
+    .carte .num{font-size:13px;font-weight:700;color:var(--sky-dark);letter-spacing:1px;margin-bottom:12px}
+    .carte h3{font-size:20px;letter-spacing:-.02em;margin-bottom:8px}
+    .carte p{font-size:15px;color:var(--muted)}
+
+    .exemple-tete{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:end;margin-bottom:44px}
+    .exemple-tete p{color:rgba(255,255,255,.72);font-size:17px}
+    .vitrine{display:grid;grid-template-columns:auto auto 1fr;gap:28px;align-items:center}
+    .vitrine .ecran{grid-column:1/-1}
+    .ecran{border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.14);background:#1d1d1f}
+    .ecran-barre{display:flex;gap:6px;align-items:center;padding:10px 14px;background:#2a2a2c}
+    .ecran-barre i{width:10px;height:10px;border-radius:50%;background:#555}
+    .ecran-barre span{margin-left:10px;font-size:12px;color:rgba(255,255,255,.55)}
+    .telephone{width:190px;border-radius:34px;border:7px solid #2a2a2c;overflow:hidden;background:#2a2a2c;box-shadow:0 0 0 1px rgba(255,255,255,.12)}
+    .points{list-style:none;display:grid;gap:14px;padding-left:12px}
+    .points li{position:relative;padding-left:26px;color:rgba(255,255,255,.82);font-size:16px}
+    .points li::before{content:"";position:absolute;left:0;top:.6em;width:12px;height:2px;background:var(--sky)}
+    .fait{margin-top:34px;padding:18px 22px;border:1px solid rgba(14,165,233,.35);border-radius:14px;background:rgba(14,165,233,.07);font-size:16px;color:rgba(255,255,255,.85)}
+    .lien-fort{display:inline-block;margin-top:26px;font-size:17px;font-weight:600;color:var(--sky-light);border-bottom:1px solid rgba(125,211,252,.4);padding-bottom:2px}
+    .lien-fort:hover{color:#fff;border-color:#fff}
+
+    .etapes{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px;margin-top:44px;counter-reset:e}
+    .etapes li{counter-increment:e;background:#fff;border-radius:20px;padding:28px 24px}
+    .etapes li::before{content:counter(e);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--sky);color:#fff;font-weight:700;margin-bottom:16px}
+    .etapes h3{font-size:19px;letter-spacing:-.02em;margin-bottom:8px}
+    .etapes p{font-size:15px;color:var(--muted)}
+
+    .contact{text-align:center}
+    .contact .chapo{margin:0 auto}
+    .coordonnees{margin-top:26px;font-size:16px;color:rgba(255,255,255,.7)}
+    .coordonnees a{color:#fff;font-weight:600}
+    .coordonnees a:hover{color:var(--sky)}
+
+    footer{border-top:1px solid rgba(255,255,255,.08);padding:30px 22px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;max-width:1100px;margin:0 auto}
+    .footer-links{display:flex;gap:18px;flex-wrap:wrap;font-size:12px}
+    .footer-links a{color:rgba(255,255,255,.5)}
+    .footer-links a:hover{color:var(--sky)}
+    .footer-copy{font-size:12px;color:rgba(255,255,255,.3)}
+
+    @media(max-width:860px){
+      .exemple-tete{grid-template-columns:1fr;gap:12px}
+      .vitrine{grid-template-columns:1fr 1fr}
+      .points{grid-column:1/-1;padding-left:0;margin-top:8px}
+      .telephone{width:100%;max-width:220px;justify-self:center}
+    }
+    @media(max-width:560px){
+      section{padding:72px 0}
+      .hero{padding:120px 0 70px}
+      .nav-liens .discret{display:none}
+      .telephone{border-width:5px;border-radius:26px}
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-brand" aria-label="Neova, accueil"><span class="brand-name">NEO<em>VA</em></span></a>
+  <div class="nav-liens">
+    <a class="discret" href="/realisations/">Réalisations</a>
+    <a class="discret" href="#exemple">Exemple</a>
+    <a class="nav-cta" href="https://calendar.app.google/R4ugqFzZaBMKv9Q47" target="_blank" rel="noopener">Réserver 15 min</a>
+  </div>
+</nav>
+
+<main>
+  <section class="hero sombre">
+    <div class="wrap">
+      <span class="eyebrow">Sites sur mesure</span>
+      <h1>Un site qui travaille<br><em>pendant que vous travaillez.</em></h1>
+      <p class="chapo">Vos clients réservent, commandent et paient en ligne, à toute heure. Vous, vous modifiez vos textes, vos photos et vos prix vous-même, sans aucune connaissance technique.</p>
+      <div class="boutons">
+        <a class="bouton" href="https://calendar.app.google/R4ugqFzZaBMKv9Q47" target="_blank" rel="noopener">Parlons de votre site</a>
+        <a class="bouton bouton-ligne" href="#exemple">Voir un exemple réel</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="clair">
+    <div class="wrap">
+      <span class="eyebrow">Ce que votre site fait à votre place</span>
+      <h2>Moins de messages à gérer.<br>Plus de clients servis.</h2>
+      <div class="cartes">
+        <article class="carte"><p class="num">01</p><h3>Il prend les réservations</h3><p>Des créneaux qui se répètent chaque semaine, les places restantes à jour, un acompte payé en ligne pour confirmer. Plus besoin de répondre « il reste de la place ? ».</p></article>
+        <article class="carte"><p class="num">02</p><h3>Il vend vos produits</h3><p>Une boutique avec stock, options de taille ou de couleur, frais de livraison calculés tout seuls et paiement sécurisé par carte.</p></article>
+        <article class="carte"><p class="num">03</p><h3>Il vous laisse la main</h3><p>Un espace à vous, sur votre téléphone : textes, photos, prix, horaires, catégories. Vous changez, le site suit.</p></article>
+        <article class="carte"><p class="num">04</p><h3>Il vous appartient</h3><p>Votre nom de domaine, votre compte de paiement, vos mails à votre nom. L'argent arrive directement chez vous, et je ne prends aucune commission sur vos ventes.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sombre" id="exemple">
+    <div class="wrap">
+      <div class="exemple-tete">
+        <div>
+          <span class="eyebrow">Exemple réel</span>
+          <h2>Les Mailles de Leïla</h2>
+        </div>
+        <p>Créatrice et animatrice d'ateliers de crochet à Saint-Denis, à La Réunion. Elle voulait que ses ateliers se réservent et que ses créations se vendent, sans y passer ses soirées.</p>
+      </div>
+      <div class="vitrine">
+        <figure class="ecran">
+          <div class="ecran-barre" aria-hidden="true"><i></i><i></i><i></i><span>lesmaillesdeleila.re</span></div>
+          <img src="leila-ordi-boutique.jpg" width="1200" height="717" alt="La boutique du site Les Mailles de Leïla sur ordinateur : catégories Animaux marins, Squishy Dumpling, Lapin et Les minis" loading="lazy"/>
+        </figure>
+        <figure class="telephone"><img src="leila-mobile-accueil.jpg" width="508" height="1100" alt="L'accueil du site Les Mailles de Leïla sur téléphone" loading="lazy"/></figure>
+        <figure class="telephone"><img src="leila-mobile-boutique.jpg" width="508" height="1100" alt="La boutique du site Les Mailles de Leïla sur téléphone" loading="lazy"/></figure>
+        <ul class="points">
+          <li>Réservation des ateliers adultes et enfants, avec la fiche d'inscription des enfants</li>
+          <li>Boutique crochet et couture, rangée par catégories</li>
+          <li>Paiement en ligne, livraison à La Réunion ou remise en main propre</li>
+          <li>Confirmation envoyée toute seule au client et à Leïla</li>
+          <li>Un espace où elle modifie tout elle-même, depuis son téléphone</li>
+          <li>Son nom de domaine, son compte de paiement, ses mails à son nom</li>
+        </ul>
+      </div>
+      <p class="fait">En ligne depuis novembre 2026. Premier paiement encaissé sur le site quelques jours après l'ouverture.</p>
+      <a class="lien-fort" href="https://lesmaillesdeleila.re" target="_blank" rel="noopener">Visiter lesmaillesdeleila.re →</a>
+    </div>
+  </section>
+
+  <section class="clair">
+    <div class="wrap">
+      <span class="eyebrow">Comment ça se passe</span>
+      <h2>Trois étapes, un seul interlocuteur.</h2>
+      <ol class="etapes">
+        <li><h3>On en parle 15 minutes</h3><p>Vous me dites ce que vous vendez et ce qui vous prend du temps. Je vous dis ce que le site peut faire à votre place.</p></li>
+        <li><h3>Je construis, vous validez</h3><p>Un devis clair sous 48 heures, puis je vous montre le site au fur et à mesure. Rien ne part en ligne sans votre accord.</p></li>
+        <li><h3>Vous prenez la main</h3><p>Nom de domaine, paiement et mails branchés. Je vous montre comment tout modifier, et je reste joignable ensuite.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sombre contact">
+    <div class="wrap">
+      <span class="eyebrow">Votre site</span>
+      <h2>Parlons de votre projet.</h2>
+      <p class="chapo">15 minutes au téléphone, sans engagement. Vous repartez au moins avec une idée claire de ce qu'un site peut faire pour vous.</p>
+      <div class="boutons">
+        <a class="bouton" href="https://calendar.app.google/R4ugqFzZaBMKv9Q47" target="_blank" rel="noopener">Réserver 15 minutes</a>
+      </div>
+      <p class="coordonnees"><a href="tel:+33783802565">07 83 80 25 65</a> · <a href="mailto:contact@neova.agency?subject=Mon%20site%20sur%20mesure">contact@neova.agency</a></p>
+      <a class="lien-fort" href="/realisations/">Voir toutes les réalisations →</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span class="footer-copy">© 2026 Neova · Moins de tâches. Plus de clients.</span>
+  <div class="footer-links">
+    <a href="/">Accueil</a>
+    <a href="/realisations/">Réalisations</a>
+    <a href="/mentions-legales.html">Mentions légales</a>
+    <a href="/confidentialite.html">Confidentialité</a>
+  </div>
+</footer>
+
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "809ada0c61c2436a82fe9d762f22730a"}'></script>
+</body>
+</html>
