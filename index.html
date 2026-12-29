@@ -2550,6 +2550,9 @@ footer .footer-copy{color:rgba(255,255,255,.5)}
 <style>
 /* Refonte du 29/12/2026 : problèmes, fiabilité, pilotage, réalisations. */
 .rq-grille-4 .rq-carte h3{font-size:20px;margin-bottom:8px}
+.rq-grille-4 .rq-apres{padding:18px 18px 16px;border-color:#bae6fd}
+.rq-grille-4 .rq-apres b{color:#515154;margin-bottom:7px}
+.rq-resultat{display:block;margin:0 0 7px;font-size:23px;font-weight:700;letter-spacing:-.6px;line-height:1.18;color:#0369a1;text-wrap:balance}
 .fia{background:#050507;padding:110px 6%;text-align:center}
 .fia .section-eyebrow,.pq-nuit .section-eyebrow{color:rgba(255,255,255,.62)}
 .fia-titre{font-size:clamp(32px,4.4vw,56px);font-weight:700;letter-spacing:-1.6px;line-height:1.08;color:#fff;margin:8px auto 18px;max-width:900px;text-wrap:balance}
@@ -2640,6 +2643,8 @@ footer .footer-copy{color:rgba(255,255,255,.5)}
   .fia-intro,.rq-intro{font-size:16px;margin-bottom:24px}
   .fia-grille,.frise-6,.pq-grille-6{grid-template-columns:1fr;gap:10px}
   .rq-grille-4 .rq-avant{display:none}
+  .rq-grille-4 .rq-apres{padding:15px 15px 14px}
+  .rq-resultat{font-size:21px}
   .rq-grille-4 .rq-carte h3{font-size:18.5px;margin-bottom:12px}
   .fia-item{display:grid;grid-template-columns:48px 1fr;column-gap:14px;padding:18px 16px}
   .fia-item svg{grid-row:1/3;margin:0;width:48px;height:48px}
@@ -2708,27 +2713,27 @@ footer .footer-copy{color:rgba(255,255,255,.5)}
 <section class="rq-section" id="ce-qu-on-construit">
   <span class="section-eyebrow">Ce qu'on construit</span>
   <h2 class="rq-titre">On part de votre problème, <em>pas de la technologie.</em></h2>
-  <p class="rq-intro">Chaque entreprise a ses propres problèmes. En voici quatre, qu'on retrouve dans beaucoup de métiers, et ce que nous construisons pour les régler.</p>
+  <p class="rq-intro">Chaque entreprise a ses propres problèmes. En voici quatre, fréquents dans beaucoup de métiers, et le résultat visé pour chacun.</p>
   <div class="rq-grille rq-grille-4">
     <article class="rq-carte">
       <h3>Des clients perdus parce que personne ne répond au téléphone</h3>
       <p class="rq-avant">Pendant un rendez-vous, le soir ou le samedi, l'appel sonne dans le vide.</p>
-      <p class="rq-apres"><b>Standard téléphonique sur mesure</b> Un accueil téléphonique intelligent prend en charge les demandes selon vos règles, et vous envoie le résumé. <a href="/demo-standard/">Écouter la démo &#8594;</a></p>
+      <p class="rq-apres"><b>Standard téléphonique sur mesure</b> <strong class="rq-resultat">Ne plus perdre de clients au téléphone</strong> Un accueil téléphonique intelligent prend en charge les demandes selon vos règles, et vous envoie le résumé. <a href="/demo-standard/">Écouter la démo &#8594;</a></p>
     </article>
     <article class="rq-carte">
       <h3>Des devis qui restent sans réponse</h3>
       <p class="rq-avant">Relancer demande du temps, et le bon moment passe vite.</p>
-      <p class="rq-apres"><b>Automatisation sur mesure</b> Chaque devis est suivi et relancé à la bonne date, avec vos mots, pour éviter de laisser passer une opportunité.</p>
+      <p class="rq-apres"><b>Automatisation sur mesure</b> <strong class="rq-resultat">Ne plus oublier les tâches importantes</strong> Chaque devis est suivi et relancé à la bonne date, avec vos mots, pour éviter de laisser passer une opportunité.</p>
     </article>
     <article class="rq-carte">
       <h3>Des équipes prises par les tâches répétitives</h3>
       <p class="rq-avant">Lire des mails, trier des documents, recopier les mêmes informations.</p>
-      <p class="rq-apres"><b>Agent IA sur mesure</b> Il lit, trie et prépare selon vos règles. Vous gardez les décisions qui comptent.</p>
+      <p class="rq-apres"><b>Agent IA sur mesure</b> <strong class="rq-resultat">Traiter les demandes plus rapidement</strong> Il lit, trie et prépare selon vos règles. Vous gardez les décisions qui comptent.</p>
     </article>
     <article class="rq-carte">
       <h3>Des informations dispersées entre plusieurs outils</h3>
       <p class="rq-avant">Un tableau ici, une boîte mail là, et personne n'a la vue complète.</p>
-      <p class="rq-apres"><b>Logiciel sur mesure</b> Un espace de gestion adapté à votre fonctionnement, relié aux outils que vous gardez.</p>
+      <p class="rq-apres"><b>Logiciel sur mesure</b> <strong class="rq-resultat">Simplifier la gestion quotidienne</strong> Un espace de gestion adapté à votre fonctionnement, relié aux outils que vous gardez.</p>
     </article>
   </div>
 </section>
@@ -2825,6 +2830,19 @@ footer .footer-copy{color:rgba(255,255,255,.5)}
          changer l'image et les lignes. L'étiquette dit le type de système.
          Uniquement des faits et des chiffres réels, avec l'accord du client. -->
     <article class="preuve">
+      <img src="/sites-sur-mesure/leila-vitrine.jpg" width="1200" height="720" alt="Le site Les Mailles de Leïla : la boutique sur ordinateur et l'accueil sur téléphone" loading="lazy"/>
+      <div class="preuve-corps">
+        <span class="preuve-etat">Réservation et vente en ligne</span>
+        <h3>Les Mailles de Leïla</h3>
+        <dl>
+          <div><dt>Le problème</dt><dd>Des réservations et des commandes à gérer à la main, une par une.</dd></div>
+          <div><dt>La solution</dt><dd>Réservation, paiement et livraison se gèrent tout seuls. Leïla modifie tout elle-même.</dd></div>
+          <div><dt>Le résultat</dt><dd>En ligne depuis novembre 2026. Premier paiement encaissé quelques jours après l'ouverture.</dd></div>
+        </dl>
+        <a href="/sites-sur-mesure/">Voir le détail &#8594;</a>
+      </div>
+    </article>
+    <article class="preuve">
       <div class="preuve-video">
         <video controls preload="none" playsinline width="1200" height="720" poster="/demos/location.jpg" src="/demos/location.mp4" aria-label="une réservation de voiture prise par téléphone"></video>
         <button type="button" class="preuve-lire" hidden aria-label="Lire l'exemple : une réservation de voiture prise par téléphone"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Écouter, 55 s</i></button>
@@ -2867,19 +2885,6 @@ footer .footer-copy{color:rgba(255,255,255,.5)}
           <div><dt>La solution</dt><dd>Une assistante qui appelle, comprend la raison et propose une solution.</dd></div>
           <div><dt>Dans la vidéo</dt><dd>Un appel, puis le compte rendu envoyé à l'équipe.</dd></div>
         </dl>
-      </div>
-    </article>
-    <article class="preuve">
-      <img src="/sites-sur-mesure/leila-vitrine.jpg" width="1200" height="720" alt="Le site Les Mailles de Leïla : la boutique sur ordinateur et l'accueil sur téléphone" loading="lazy"/>
-      <div class="preuve-corps">
-        <span class="preuve-etat">Réservation et vente en ligne</span>
-        <h3>Les Mailles de Leïla</h3>
-        <dl>
-          <div><dt>Le problème</dt><dd>Des réservations et des commandes à gérer à la main, une par une.</dd></div>
-          <div><dt>La solution</dt><dd>Réservation, paiement et livraison se gèrent tout seuls. Leïla modifie tout elle-même.</dd></div>
-          <div><dt>Le résultat</dt><dd>En ligne depuis novembre 2026. Premier paiement encaissé quelques jours après l'ouverture.</dd></div>
-        </dl>
-        <a href="/sites-sur-mesure/">Voir le détail &#8594;</a>
       </div>
     </article>
   </div>
