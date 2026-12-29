@@ -2590,10 +2590,17 @@ footer .footer-copy{color:rgba(255,255,255,.5)}
 .methode .etape-offerte p{color:rgba(255,255,255,.88)}
 .preuves-grille{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:20px;text-align:left}
 .preuve{display:flex;flex-direction:column;border-radius:20px;overflow:hidden;background:var(--apple-gray);border:1px solid #e5e5ea}
-.preuve img{display:block;width:100%;height:auto;aspect-ratio:1200/717;object-fit:cover;object-position:top;border-bottom:1px solid #e5e5ea}
+.preuve img{display:block;width:100%;height:auto;aspect-ratio:5/3;object-fit:cover}
+.preuve-video{position:relative;aspect-ratio:5/3;background:#070b14}
+.preuve-video video{display:block;width:100%;height:100%;object-fit:cover}
+.preuve-lire{position:absolute;inset:0;width:100%;border:0;padding:0 0 6.5% 6%;cursor:pointer;display:flex;align-items:flex-end;justify-content:flex-start;background:none;color:#fff;font:600 15px/1 inherit;font-family:inherit}
+.preuve-lire[hidden]{display:none}
+.preuve-lire i{display:flex;align-items:center;gap:9px;padding:12px 18px 12px 14px;border-radius:999px;background:#0277b6;font-style:normal;transition:background .2s}
+.preuve-lire:hover i{background:#02659b}
+.preuve-lire svg{width:18px;height:18px;fill:#fff}
+.preuve-lire:focus-visible{outline:3px solid #38BDF8;outline-offset:-5px}
 .preuve-corps{display:flex;flex-direction:column;flex:1;padding:24px 24px 22px}
-.preuve-etat{align-self:flex-start;font-size:12.5px;font-weight:700;padding:4px 11px;border-radius:999px;color:#515154;background:#e5e5ea}
-.preuve-etat.livre{color:#14532d;background:#dcfce7}
+.preuve-etat{align-self:flex-start;font-size:12.5px;font-weight:700;padding:4px 11px;border-radius:999px;color:#075985;background:#e0f2fe}
 .preuve h3{font-size:22px;font-weight:700;letter-spacing:-.5px;color:var(--near-black);margin:12px 0 10px}
 .preuve dl{margin:0 0 18px}
 .preuve dl>div{padding:9px 0;border-top:1px solid #dedee3}
@@ -2620,21 +2627,40 @@ footer .footer-copy{color:rgba(255,255,255,.5)}
 .btn-fill:hover{background:#0369a1}
 .pil-sous-titre{text-wrap:balance}
 @media(max-width:980px){.fia-grille{grid-template-columns:1fr 1fr}.frise-6,.pq-grille-6{grid-template-columns:1fr 1fr}}
-@media(max-width:760px){.preuves-grille,.pil-phases{grid-template-columns:1fr}.preuves-grille{max-width:560px}}
+@media(max-width:760px){
+  .pil-phases{grid-template-columns:1fr}
+  .preuves-grille{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -18px;padding:0 18px 14px;scroll-padding:0 18px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .preuves-grille::-webkit-scrollbar{display:none}
+  .preuve{flex:0 0 86%;max-width:420px;scroll-snap-align:start}
+}
 @media(max-width:640px){
-  .fia,.pil,.preuves{padding:64px 18px}
+  .rq-section,.fia,.pil,.preuves,.methode,.pq,.histoire,.faq-section{padding:54px 18px}
+  .preuves{overflow:hidden}
   .fia-titre{font-size:31px;letter-spacing:-1px}
-  .fia-intro{font-size:16px;margin-bottom:28px}
-  .fia-grille,.frise-6,.pq-grille-6{grid-template-columns:1fr;gap:12px}
-  .fia-item{display:grid;grid-template-columns:52px 1fr;column-gap:16px;padding:20px 18px}
-  .fia-item svg{grid-row:1/3;margin:0}
-  .fia-verbe{font-size:22px;margin:0;align-self:end}
+  .fia-intro,.rq-intro{font-size:16px;margin-bottom:24px}
+  .fia-grille,.frise-6,.pq-grille-6{grid-template-columns:1fr;gap:10px}
+  .rq-grille-4 .rq-avant{display:none}
+  .rq-grille-4 .rq-carte h3{font-size:18.5px;margin-bottom:12px}
+  .fia-item{display:grid;grid-template-columns:48px 1fr;column-gap:14px;padding:18px 16px}
+  .fia-item svg{grid-row:1/3;margin:0;width:48px;height:48px}
+  .fia-verbe{font-size:21px;margin:0;align-self:end}
   .fia-item h3{margin:2px 0 0}
-  .fia-item p{grid-column:1/-1;margin:14px 0 0}
-  .fia-item p.fia-ex{margin-top:14px;padding-top:12px}
-  .pil-phase{padding:20px 18px 16px}
-  .pil-detail>div{grid-template-columns:1fr}
-  .preuve-corps{padding:20px 18px}
+  .fia-item p{grid-column:1/-1;margin:12px 0 0}
+  .fia-item p.fia-ex{margin-top:10px;padding-top:10px}
+  .fia-ex b{display:inline;margin-right:5px}
+  .pil-phases{gap:10px}
+  .pil-phase{padding:18px 18px 14px}
+  .pil-phase li{padding-top:5px;padding-bottom:5px}
+  .pil-phase li::before{top:11px}
+  .pil-sous-titre{margin:32px 0 10px}
+  .pil-detail>div{grid-template-columns:1fr;padding:11px 2px}
+  .methode .frise{margin:24px auto;gap:0}
+  .methode .etape{padding:14px 16px;border-radius:0;border-width:0 0 1px;background:none}
+  .methode .etape-offerte{border-radius:14px;border-width:1px;background:rgba(56,189,248,.12);margin:8px 0 0}
+  .pq-nuit .pq-grille{gap:0}
+  .pq-nuit .pq-item{background:none;border-width:1px 0 0;border-radius:0;padding:13px 2px}
+  .pq-nuit .pq-item b{font-size:17px;margin-bottom:2px}
+  .preuve-corps{padding:18px 16px}
   .faq-item ul{padding:0 18px 20px}
 }
 </style>
@@ -2792,41 +2818,71 @@ footer .footer-copy{color:rgba(255,255,255,.5)}
 
 <section class="preuves" id="realisations">
   <span class="section-eyebrow">Réalisations</span>
-  <h2 class="pq-titre">Ce qu'on a construit, <em>et ce que ça donne.</em></h2>
-  <div class="preuves-grille">
+  <h2 class="pq-titre">Des exemples de ce qu'on a <em>déjà construit.</em></h2>
+  <p class="rq-intro">Quatre métiers, quatre problèmes différents. Dans les vidéos, les entreprises et les clients sont inventés, et les voix sont générées par IA.</p>
+  <div class="preuves-grille" tabindex="0" role="group" aria-label="Exemples de réalisations">
     <!-- POUR AJOUTER UNE RÉALISATION : copier un bloc <article class="preuve"> entier,
-         changer l'image et les quatre lignes. Étiquette « Livré » ou « Démonstration ».
+         changer l'image et les lignes. L'étiquette dit le type de système.
          Uniquement des faits et des chiffres réels, avec l'accord du client. -->
     <article class="preuve">
-      <img src="/sites-sur-mesure/leila-ordi-boutique.jpg" width="1200" height="717" alt="La boutique en ligne Les Mailles de Leïla" loading="lazy"/>
+      <div class="preuve-video">
+        <video controls preload="none" playsinline width="1200" height="720" poster="/demos/location.jpg" src="/demos/location.mp4" aria-label="une réservation de voiture prise par téléphone"></video>
+        <button type="button" class="preuve-lire" hidden aria-label="Lire l'exemple : une réservation de voiture prise par téléphone"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Écouter, 55 s</i></button>
+      </div>
       <div class="preuve-corps">
-        <span class="preuve-etat livre">Livré</span>
-        <h3>Les Mailles de Leïla</h3>
+        <span class="preuve-etat">Standard téléphonique</span>
+        <h3>Une agence de location de voitures</h3>
         <dl>
-          <div><dt>Le problème</dt><dd>Réserver des ateliers et vendre des créations, sans y passer ses soirées.</dd></div>
-          <div><dt>La solution</dt><dd>Un site sur mesure, avec réservation et boutique.</dd></div>
-          <div><dt>Le fonctionnement</dt><dd>Le client réserve et paie en ligne, la confirmation part toute seule. Leïla modifie tout elle-même.</dd></div>
-          <div><dt>Le résultat</dt><dd>En ligne depuis novembre 2026. Premier paiement encaissé quelques jours après l'ouverture.</dd></div>
+          <div><dt>Le problème</dt><dd>Le téléphone sonne pendant que l'équipe est avec des clients.</dd></div>
+          <div><dt>La solution</dt><dd>Un standard qui donne le prix, réserve et envoie le lien de paiement.</dd></div>
+          <div><dt>Dans la vidéo</dt><dd>Une réservation complète, du bonjour au SMS.</dd></div>
         </dl>
-        <a href="/sites-sur-mesure/">Voir le projet &#8594;</a>
       </div>
     </article>
     <article class="preuve">
-      <img src="/demo-standard/recu.jpg" width="1200" height="717" alt="Le mail reçu après un appel de démonstration : date du rendez-vous, nom du client et demande" loading="lazy"/>
+      <div class="preuve-video">
+        <video controls preload="none" playsinline width="1200" height="720" poster="/demos/courtier.jpg" src="/demos/courtier.mp4" aria-label="un dossier de prêt suivi jusqu'à la dernière pièce"></video>
+        <button type="button" class="preuve-lire" hidden aria-label="Lire l'exemple : un dossier de prêt suivi jusqu'à la dernière pièce"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Écouter, 32 s</i></button>
+      </div>
       <div class="preuve-corps">
-        <span class="preuve-etat">Démonstration</span>
-        <h3>Le standard téléphonique</h3>
+        <span class="preuve-etat">Suivi des dossiers</span>
+        <h3>Un courtier en crédit</h3>
         <dl>
-          <div><dt>Le problème</dt><dd>Un client appelle, et personne ne peut décrocher.</dd></div>
-          <div><dt>La solution</dt><dd>Un standard qui répond sur le numéro habituel de l'entreprise.</dd></div>
-          <div><dt>Le fonctionnement</dt><dd>Il comprend la demande, propose des créneaux et pose le rendez-vous dans l'agenda.</dd></div>
-          <div><dt>Le résultat</dt><dd>Sur l'appel à écouter, le rendez-vous est pris en 1 min 25.</dd></div>
+          <div><dt>Le problème</dt><dd>Des dossiers incomplets, et des pièces à réclamer plusieurs fois.</dd></div>
+          <div><dt>La solution</dt><dd>Un système qui répond, contrôle les pièces et relance. Le courtier garde la décision.</dd></div>
+          <div><dt>Dans la vidéo</dt><dd>Un dossier, de la demande à la dernière pièce.</dd></div>
         </dl>
-        <a href="/demo-standard/">Écouter l'appel &#8594;</a>
+      </div>
+    </article>
+    <article class="preuve">
+      <div class="preuve-video">
+        <video controls preload="none" playsinline width="1200" height="720" poster="/demos/salle.jpg" src="/demos/salle.mp4" aria-label="un appel pour une mensualité impayée"></video>
+        <button type="button" class="preuve-lire" hidden aria-label="Lire l'exemple : un appel pour une mensualité impayée"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Écouter, 32 s</i></button>
+      </div>
+      <div class="preuve-corps">
+        <span class="preuve-etat">Appels de relance</span>
+        <h3>Une salle de sport</h3>
+        <dl>
+          <div><dt>Le problème</dt><dd>Des mensualités impayées, et peu de temps pour appeler.</dd></div>
+          <div><dt>La solution</dt><dd>Une assistante qui appelle, comprend la raison et propose une solution.</dd></div>
+          <div><dt>Dans la vidéo</dt><dd>Un appel, puis le compte rendu envoyé à l'équipe.</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="preuve">
+      <img src="/sites-sur-mesure/leila-vitrine.jpg" width="1200" height="720" alt="Le site Les Mailles de Leïla : la boutique sur ordinateur et l'accueil sur téléphone" loading="lazy"/>
+      <div class="preuve-corps">
+        <span class="preuve-etat">Réservation et vente en ligne</span>
+        <h3>Les Mailles de Leïla</h3>
+        <dl>
+          <div><dt>Le problème</dt><dd>Des réservations et des commandes à gérer à la main, une par une.</dd></div>
+          <div><dt>La solution</dt><dd>Réservation, paiement et livraison se gèrent tout seuls. Leïla modifie tout elle-même.</dd></div>
+          <div><dt>Le résultat</dt><dd>En ligne depuis novembre 2026. Premier paiement encaissé quelques jours après l'ouverture.</dd></div>
+        </dl>
+        <a href="/sites-sur-mesure/">Voir le détail &#8594;</a>
       </div>
     </article>
   </div>
-  <p class="rq-note"><a class="rq-lien" href="/realisations/">Voir toutes les réalisations &#8594;</a></p>
 </section>
 
 <section class="pq pq-nuit" id="pourquoi">
@@ -3279,6 +3335,19 @@ footer .footer-copy{color:rgba(255,255,255,.5)}
 })();
 </script>
 
+<script>
+/* Démonstrations : bouton de lecture lisible, une seule vidéo à la fois. Sans JS, les commandes du navigateur suffisent. */
+(function(){
+  var b=[].slice.call(document.querySelectorAll('.preuve-video'));
+  b.forEach(function(c){
+    var v=c.querySelector('video'),l=c.querySelector('.preuve-lire');
+    v.controls=false;l.hidden=false;
+    l.addEventListener('click',function(){l.hidden=true;v.controls=true;v.play();v.focus()});
+    v.addEventListener('play',function(){b.forEach(function(o){var w=o.querySelector('video');if(w!==v)w.pause()})});
+    v.addEventListener('ended',function(){v.controls=false;l.hidden=false;v.load()});
+  });
+})();
+</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "809ada0c61c2436a82fe9d762f22730a"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
